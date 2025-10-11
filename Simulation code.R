@@ -54,7 +54,6 @@ alphahat.ols[,i]=alpha.hat
 
 #---------------------HKBadj (1975)-------------------------------
         
-sigma.hat1=p^(1+3/p)*sigma.hat
 
         HKB1=p*sigma.hat1/(sum(alphahat.m[,i]^2))
         alphahat.HKB2[,i]= solve(Ac+I*HKB1,Bc)
@@ -97,5 +96,6 @@ sigma.hat1=p^(1+3/p)*sigma.hat
       
       MSE=round(MSE,4)
       as.matrix(MSE)
+
 
 
